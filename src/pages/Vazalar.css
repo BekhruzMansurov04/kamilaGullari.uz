@@ -1,0 +1,162 @@
+
+.vazalar-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: white;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.vazalar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vazalar-top-tag {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #999;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.vazalar-title {
+  font-size: 46px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #111;
+  line-height: 1.1;
+  max-width: 600px;
+}
+
+.vazalar-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+
+.vazalar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.vaza-card {
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vaza-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+
+.vaza-image-box {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  background-color: #f7f7f7;
+}
+
+.vaza-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+
+.vaza-card:hover .vaza-image {
+  transform: scale(1.05);
+}
+
+.vaza-details {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.vaza-mini-tag {
+  font-size: 11px;
+  color: #c14574;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.vaza-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #222;
+}
+
+.vaza-footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.vaza-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+.btn-vaza-buyurtma {
+  background-color: #c14574 !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-vaza-buyurtma:hover {
+  background-color: #a3345d !important;
+}
+
+@media (max-width: 1024px) {
+  .vazalar-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .vazalar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vazalar-title {
+    font-size: 36px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .vazalar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vazalar-title {
+    font-size: 30px;
+  }
+
+  .vaza-image-box {
+    height: 300px;
+  }
+}

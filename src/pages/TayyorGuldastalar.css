@@ -1,0 +1,503 @@
+
+
+.guldasta-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 40px 20px;
+  box-sizing: border-box;
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+.guldasta-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.guldasta-top-tag {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #999999;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.guldasta-title {
+  margin: 0 0 10px 0;
+
+  color: #111111;
+
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.guldasta-subtitle {
+  margin: 0 0 40px 0;
+
+  color: #666666;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+
+.guldasta-layout {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 30px;
+}
+
+
+.filter-sidebar {
+  width: 240px;
+
+  flex-shrink: 0;
+}
+
+.filter-sidebar h3 {
+  margin: 0 0 15px 0;
+
+  color: #111111;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  border: 1px solid #f0f0f0;
+  border-radius: 6px;
+
+  background-color: #ffffff;
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 44px;
+
+  padding: 10px 16px;
+
+  box-sizing: border-box;
+
+  border-bottom: 1px solid #f9f9f9;
+
+  color: #333333;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.filter-item:hover {
+  background-color: #fafafa;
+}
+
+.filter-item:last-of-type {
+  border-bottom: none;
+}
+
+.filter-item span {
+  order: 1;
+}
+
+.filter-item input[type="radio"] {
+  order: 2;
+
+  width: 16px;
+  height: 16px;
+
+  margin: 0;
+
+  accent-color: #c14574;
+
+  cursor: pointer;
+}
+
+.border-top-filter {
+  border-top: 1px solid #eeeeee;
+
+  background-color: #fffdfd;
+}
+.clear-filter {
+  margin: 10px;
+
+  padding: 8px 12px;
+
+  border: none;
+  border-radius: 5px;
+
+  background-color: #f3f3f3;
+
+  color: #333333;
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.clear-filter:hover {
+  background-color: #e5e5e5;
+
+  transform: translateY(-1px);
+}
+
+
+.guldasta-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 20px;
+
+  flex: 1;
+}
+
+
+.buket-card-item {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+
+  background-color: #ffffff;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.buket-card-item:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.buket-img-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 240px;
+
+  overflow: hidden;
+
+  background-color: #f7f7f7;
+}
+
+
+
+
+.buket-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+
+
+.buket-card-item:hover .buket-image {
+  transform: scale(1.05);
+}
+
+.buket-info-content {
+  display: flex;
+  flex-direction: column;
+
+  flex-grow: 1;
+
+  padding: 14px;
+
+  box-sizing: border-box;
+}
+
+.buket-mini-tag {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #c14574;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+.buket-main-name {
+  margin: 0 0 3px 0;
+
+  color: #222222;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  line-height: 1.3;
+}
+
+
+.buket-size-text {
+  display: block;
+
+  margin-bottom: 15px;
+
+  color: #999999;
+
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+
+
+.buket-price-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-height: 38px;
+
+  margin-bottom: 14px;
+}
+
+
+
+.buket-old-price {
+  display: block;
+
+  margin-bottom: 1px;
+
+  color: #b5b5b5;
+
+  font-size: 13px;
+
+  text-decoration: line-through;
+}
+
+
+
+.buket-current-price {
+  display: block;
+
+  color: #111111;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+
+.btn-buket-order {
+  width: 100%;
+
+  padding: 9px 16px;
+
+  border: none;
+  border-radius: 4px;
+
+  background-color: #c14574;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.btn-buket-order:hover {
+  background-color: #a3345d;
+
+  transform: translateY(-1px);
+}
+
+.btn-buket-order:active {
+  transform: translateY(0);
+}
+
+
+.no-products {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 250px;
+
+  grid-column: 1 / -1;
+
+  padding: 30px;
+
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+
+  text-align: center;
+}
+
+.no-products h3 {
+  margin: 0 0 8px 0;
+
+  color: #222222;
+
+  font-size: 18px;
+}
+
+.no-products p {
+  margin: 0 0 10px 0;
+
+  color: #888888;
+
+  font-size: 14px;
+}
+
+
+
+@media (max-width: 1100px) {
+
+  .guldasta-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+@media (max-width: 900px) {
+
+  .guldasta-layout {
+    flex-direction: column;
+  }
+
+  .filter-sidebar {
+    width: 100%;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+
+  .guldasta-grid {
+    width: 100%;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+@media (max-width: 750px) {
+
+  .guldasta-page {
+    padding: 30px 15px;
+  }
+
+  .guldasta-title {
+    font-size: 38px;
+  }
+
+  .guldasta-subtitle {
+    margin-bottom: 30px;
+  }
+
+  .guldasta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+  }
+
+  .buket-img-wrapper {
+    height: 220px;
+  }
+
+}
+
+
+@media (max-width: 500px) {
+
+  .guldasta-page {
+    padding: 25px 12px;
+  }
+
+  .guldasta-title {
+    font-size: 32px;
+  }
+
+  .guldasta-subtitle {
+    font-size: 14px;
+  }
+
+  .guldasta-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .buket-img-wrapper {
+    height: 280px;
+  }
+
+  .buket-main-name {
+    font-size: 16px;
+  }
+
+  .buket-current-price {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 350px) {
+
+  .guldasta-title {
+    font-size: 28px;
+  }
+
+  .buket-img-wrapper {
+    height: 240px;
+  }
+
+}

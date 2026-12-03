@@ -1,0 +1,345 @@
+
+.chegirma-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: white;
+  padding: 40px 20px;
+  color: #222;
+}
+
+.chegirma-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.sodiqlik-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+.sodiqlik-text-side {
+  flex: 1.2;
+}
+
+.chegirma-top-tag {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #999;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.chegirma-main-title {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 16px 0;
+  color: #111;
+}
+
+.chegirma-description {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+
+.btn-telegram-reg {
+  background-color: #c14574 !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-telegram-reg:hover {
+  background-color: #a3345d !important;
+}
+
+
+.sodiqlik-card-side {
+  flex: 0.8;
+  background: white;
+  border: 1px solid #f2f2f2;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+}
+
+.percent-badge-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+
+.big-percent {
+  font-size: 72px;
+  font-weight: 800;
+  color: #c14574;
+  line-height: 1;
+}
+
+.percent-label {
+  font-size: 14px;
+  color: #222;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step-item-mini {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  border: 1px solid #f9f9f9;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.step-num-mini {
+  font-size: 12px;
+  font-weight: 700;
+  color: #c14574;
+  background-color: #fff3f6;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-item-mini p {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+
+.chegirma-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 35px;
+}
+
+.chegirma-section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: #111;
+}
+
+.chegirma-section-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+*/
+
+.btn-view-all-offers {
+  background-color: #c14574 !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-view-all-offers:hover {
+  background-color: #a3345d !important;
+}
+
+
+.chegirma-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+
+
+.chegirma-card-item {
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chegirma-card-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+
+
+.chegirma-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background-color: #f7f7f7;
+}
+
+
+.chegirma-buket-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.chegirma-card-item:hover .chegirma-buket-image {
+  transform: scale(1.05);
+}
+.chegirma-info-content {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.buket-mini-tag {
+  font-size: 11px;
+  color: #c14574;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.buket-main-name {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 2px 0;
+  color: #222;
+}
+
+.buket-size-text {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 15px;
+  display: block;
+}
+
+
+
+.buket-price-section {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+  min-height: 38px;
+  justify-content: flex-end;
+}
+
+.buket-old-price {
+  font-size: 13px;
+  color: #b5b5b5;
+  text-decoration: line-through;
+  margin-bottom: 1px;
+}
+
+.buket-current-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+
+.btn-buket-order {
+  background-color: #c14574 !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.btn-buket-order:hover {
+  background-color: #a3345d !important;
+}
+
+@media (max-width: 1024px) {
+  .chegirma-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 850px) {
+  .sodiqlik-hero {
+    flex-direction: column;
+  }
+
+  .sodiqlik-card-side {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .chegirma-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 650px) {
+  .chegirma-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .chegirma-main-title {
+    font-size: 34px;
+  }
+
+  .chegirma-section-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 450px) {
+  .chegirma-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chegirma-page {
+    padding: 30px 15px;
+  }
+
+  .chegirma-main-title {
+    font-size: 30px;
+  }
+
+  .big-percent {
+    font-size: 60px;
+  }
+
+  .chegirma-img-wrapper {
+    height: 300px;
+  }
+}

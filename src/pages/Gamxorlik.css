@@ -1,0 +1,255 @@
+
+.parvarish-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: white;
+  padding: 50px 20px;
+  color: #222;
+}
+
+.parvarish-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+
+.parvarish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.header-text-side {
+  flex: 1.2;
+}
+
+.header-mini-tag {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #999;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.header-main-title {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 16px 0;
+  color: #111;
+}
+
+.header-description {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+
+.btn-select-bouquet {
+  background-color: #c14574 !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-select-bouquet:hover {
+  background-color: #a3345d !important;
+}
+
+
+
+.header-image-side {
+  flex: 0.8;
+}
+
+.bouquet-preview-box {
+  width: 100%;
+  height: 380px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f7f7f7;
+}
+
+
+.bouquet-preview-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.bouquet-preview-box:hover .bouquet-preview-image {
+  transform: scale(1.05);
+}
+
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+
+.step-card {
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.01);
+}
+
+.step-number {
+  font-size: 13px;
+  font-weight: 700;
+  color: #c14574;
+  background-color: #fff3f6;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-content-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 4px 0 10px 0;
+  color: #111;
+}
+
+.step-text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+.parvarish-action-banner {
+  background-color: #fffdfd;
+  border: 1px solid #fceef2;
+  border-radius: 8px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.banner-text-content {
+  max-width: 75%;
+}
+
+.banner-mini-tag {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.banner-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #111;
+}
+
+.banner-desc {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+
+.btn-banner-write {
+  background-color: white !important;
+  color: #c14574 !important;
+  border: 1px solid #fceef2 !important;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-banner-write:hover {
+  background-color: #fff3f6 !important;
+  border-color: #c14574 !important;
+}
+
+
+@media (max-width: 850px) {
+
+  .parvarish-header {
+    flex-direction: column;
+  }
+
+  .header-image-side {
+    width: 100%;
+  }
+
+  .bouquet-preview-box {
+    height: 380px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .parvarish-action-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .banner-text-content {
+    max-width: 100%;
+  }
+
+  .header-main-title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .parvarish-page {
+    padding: 35px 15px;
+  }
+
+  .header-main-title {
+    font-size: 30px;
+  }
+
+  .bouquet-preview-box {
+    height: 300px;
+  }
+
+  .step-card {
+    padding: 18px;
+    gap: 14px;
+  }
+}

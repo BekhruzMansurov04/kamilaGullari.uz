@@ -1,0 +1,373 @@
+
+
+.otkritka-page {
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 40px 20px;
+
+  box-sizing: border-box;
+
+  background-color: #ffffff;
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+.otkritka-container {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+}
+
+
+.otkritka-top-tag {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #999999;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+}
+
+.otkritka-title {
+  margin: 0 0 10px 0;
+
+  color: #111111;
+
+  font-size: 46px;
+  font-weight: 700;
+
+  line-height: 1.1;
+}
+
+.otkritka-subtitle {
+  margin: 0 0 35px 0;
+
+  color: #666666;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+}
+
+
+
+.otkritka-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 25px;
+}
+
+
+
+.otkritka-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #f0f0f0;
+
+  border-radius: 8px;
+
+  background-color: #ffffff;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.02);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.otkritka-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+.otkritka-image-box {
+  position: relative;
+
+  width: 100%;
+  height: 280px;
+
+  overflow: hidden;
+
+  background-color: #f7f7f7;
+}
+
+
+
+.otkritka-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.4s ease;
+}
+
+
+
+.otkritka-card:hover .otkritka-image {
+  transform: scale(1.05);
+}
+
+
+
+
+.otkritka-details {
+  display: flex;
+  flex-direction: column;
+
+  flex-grow: 1;
+
+  padding: 16px;
+
+  box-sizing: border-box;
+}
+
+
+
+
+.otkritka-quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 55px;
+
+  margin: 0 0 15px 0;
+
+  color: #555555;
+
+  font-size: 13px;
+  font-style: italic;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+
+.otkritka-mini-tag {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #c14574;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+
+
+.otkritka-name {
+  margin: 0 0 20px 0;
+
+  color: #222222;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  line-height: 1.3;
+}
+
+
+
+
+.otkritka-footer-flex {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-top: auto;
+}
+
+
+
+.otkritka-price {
+  color: #111111;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+.btn-otkritka-buyurtma {
+  flex-shrink: 0;
+
+  padding: 8px 16px;
+
+  border: none;
+
+  border-radius: 4px;
+
+  background-color: #c14574;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.btn-otkritka-buyurtma:hover {
+  background-color: #a3345d;
+
+  transform: translateY(-1px);
+}
+
+.btn-otkritka-buyurtma:active {
+  transform: translateY(0);
+}
+
+
+
+
+@media (max-width: 1024px) {
+
+  .otkritka-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .otkritka-page {
+    padding: 30px 15px;
+  }
+
+  .otkritka-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+  }
+
+  .otkritka-title {
+    font-size: 36px;
+  }
+
+  .otkritka-image-box {
+    height: 250px;
+  }
+
+}
+
+
+
+@media (max-width: 560px) {
+
+  .otkritka-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .otkritka-image-box {
+    height: 300px;
+  }
+
+  .otkritka-quote {
+    min-height: auto;
+
+    font-size: 14px;
+  }
+
+}
+
+
+
+
+@media (max-width: 480px) {
+
+  .otkritka-page {
+    padding: 25px 12px;
+  }
+
+  .otkritka-title {
+    font-size: 32px;
+  }
+
+  .otkritka-subtitle {
+    font-size: 14px;
+  }
+
+  .otkritka-image-box {
+    height: 270px;
+  }
+
+  .otkritka-details {
+    padding: 14px;
+  }
+
+}
+
+
+@media (max-width: 360px) {
+
+  .otkritka-title {
+    font-size: 28px;
+  }
+
+  .otkritka-image-box {
+    height: 240px;
+  }
+
+  .otkritka-footer-flex {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .otkritka-price {
+    font-size: 16px;
+  }
+
+  .btn-otkritka-buyurtma {
+    width: 100%;
+  }
+
+}
+
